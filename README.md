@@ -263,7 +263,7 @@ The application follows a layered command-processing approach, with networking, 
 ### Project Structure
 
 ```text
-codecrafters-redis-java/
+redis-java/
 │
 ├── src/
 │   └── main/
