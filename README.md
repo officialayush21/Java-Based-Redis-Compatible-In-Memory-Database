@@ -283,7 +283,6 @@ codecrafters-redis-java/
 │
 ├── pom.xml
 ├── your_program.sh
-├── codecrafters.yml
 └── README.md
 ```
 
